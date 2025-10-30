@@ -61,8 +61,11 @@ app/
 # 👤 Identitas Pengembang
 
 Nama: Ihza Ananda Rachman
+
 NIM: 2300018284
+
 Slot: Kamis, 08:30–10:00
+
 Praktikum: Pemrograman Mobile
 
 # 📄 Lisensi
